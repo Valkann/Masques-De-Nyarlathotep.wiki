@@ -94,6 +94,7 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 ## Calendrier
 
 * journal-1925-01-01
+*  *  Début de l'année 1925
 * journal-1925-01-15
 * journal-1925-01-18
 * journal-1925-01-21

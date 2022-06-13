@@ -65,3 +65,8 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 * Prospectus pour la conférence du professeur Cowles
 * Télégraphe d'Elias à la société
 * Voiture des tueurs
+
+## Organisations
+
+* Institut métapsychique international
+* Société pour l’Exploration de l’Inexpliqué

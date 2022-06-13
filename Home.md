@@ -1,5 +1,5 @@
 # L'Appel de Cthulhu
-
+![Encart des masques de Nyarlathotep](http://jdracademy.fr/wiki/_media/cthulhu/mask_logo.jpg)
 _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 
 ## Comptes-rendus

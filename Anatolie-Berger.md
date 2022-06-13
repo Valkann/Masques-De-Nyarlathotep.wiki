@@ -1,5 +1,7 @@
 # Anatolie Berger
 
+![Portrait d'anatolie berger](http://jdracademy.fr/wiki/_media/cthulhu/personnages/anatolie_berger.png?w=300&h=400&tok=32d6fd)
+
 ## Histoire
 
 Anatolie Berger est une mercenaire du surnaturel au service du gouvernement français et de ses alliés, lorsque cela est nécessaire.

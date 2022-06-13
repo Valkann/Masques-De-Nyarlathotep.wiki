@@ -12,29 +12,38 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 ## Galerie des Personnages
 
 ### Personnalités d'Arkham
-*         Anthony Cowles
-*         Dr Henry Armitage
-*         Eva Cowles
-*         Rupert Merriweather
+
+* Anthony Cowles
+* Dr Henry Armitage
+* Eva Cowles
+* Rupert Merriweather
+
 ### Personnalité de France
-*         Henry Berger
-*         Marie Mendès
+
+* Henry Berger
+* Marie Mendès
+
 ### Personnalités de Londres
-*         Agnès Lindley Bloom
-*         Alexandra Lindley Bloom
-*         Edward Lindley Bloom
-*         Lady Marie Grey
-*         Lord Charles Lindley Bloom
+
+* Agnès Lindley Bloom
+* Alexandra Lindley Bloom
+* Edward Lindley Bloom
+* Lady Marie Grey
+* Lord Charles Lindley Bloom
+
 ### Personnalités de New York
-*         Erica Carlyle
-*         Jackson Elias
-*         Jonah Kensington
-*         Lieutenant Martin Poole, NYPD
-*         Miriam Atwright
-*         Roger Vane Worthington Carlyle
-*         Silas N’Kwane
+
+* Erica Carlyle
+* Jackson Elias
+* Jonah Kensington
+* Lieutenant Martin Poole, NYPD
+* Miriam Atwright
+* Roger Vane Worthington Carlyle
+* Silas N’Kwane
+
 ### Les personnages joueurs
-*         Anatolie Berger
-*         Elsa Kasner
-*         Gustave Soumard
-*         Percival Lindley Bloom, Lord Halifax
+
+* Anatolie Berger
+* Elsa Kasner
+* Gustave Soumard
+* Percival Lindley Bloom, Lord Halifax

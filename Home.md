@@ -47,3 +47,21 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 * Elsa Kasner
 * Gustave Soumard
 * Percival Lindley Bloom, Lord Halifax
+
+## Indices
+
+### Indices trouvés à New York
+
+* Boîte d’allumettes du Tigre Trébuchant
+* Carte de visite de Emerson Import
+* Étrange épée
+* Articles sur l'expédition Carlyle
+* Lettre de Jackson Elias à Jonah Kensington
+* Lettre de Miriam Atwright à Elias
+* Marque sur le front d’Elias
+* Masque de la Langue Sanglante
+* Notes écrites par Jackson Elias à Londres
+* Notes écrites par Jackson Elias à Nairobi
+* Prospectus pour la conférence du professeur Cowles
+* Télégraphe d'Elias à la société
+* Voiture des tueurs

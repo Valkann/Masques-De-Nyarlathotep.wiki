@@ -43,7 +43,7 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 
 ### Les personnages joueurs
 
-* Anatolie Berger
+* [Anatolie Berger]
 * Elsa Kasner
 * Gustave Soumard
 * Percival Lindley Bloom, Lord Halifax

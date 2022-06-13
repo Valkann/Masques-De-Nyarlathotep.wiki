@@ -93,14 +93,12 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 
 ## Calendrier
 
-* journal-1925-01-01
-  *  Début de l'année 1925
-* journal-1925-01-15
-  * Meurtre de Jackson Elias
-* journal-1925-01-18
-  * Disparition du Lieutenant Martin Poole, NYPD
-* journal-1925-01-19
-  * Enterrement de Jackson Elias
-* journal-1925-01-21
-  * Disparition du Professeur Anthony Cowles
+### 1925
+
+#### Janvier
+* 01 - Début de l'année 1925
+* 15 - Meurtre de Jackson Elias
+* 18 - Disparition du Lieutenant Martin Poole, NYPD
+* 19 - Enterrement de Jackson Elias
+* 21 - Disparition du Professeur Anthony Cowles
 

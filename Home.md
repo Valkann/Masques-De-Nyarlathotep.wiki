@@ -70,3 +70,23 @@ _Bienvenue sur le wiki de campagne des masques de Nyarlathotep._
 
 * Institut métapsychique international
 * Société pour l’Exploration de l’Inexpliqué
+
+# Lieux 
+
+## Arkham
+
+* St Mary's Hospital
+* Université de Miskatonic
+
+## New York
+
+* Boutique Ju-Ju
+* Chambre 410
+* Commissariat NYPD
+* Emerson Import
+* Greenwich Village
+* Harlem
+* Hôtel Chelsea
+* Les districts à clapiers
+* Maison de NY de la SEI
+* Prospero Press
